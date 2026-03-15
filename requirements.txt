@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+transformers
+torch
+nltk
+vaderSentiment
+pyttsx3
+pydub
+numpy
+scipy
+python-multipart
+jinja2
+loguru
